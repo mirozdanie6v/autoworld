@@ -10,6 +10,14 @@
 
 *Illustrated product flow, not a screenshot.*
 
+## Recorded walkthrough
+
+[![Recorded autoworld interface](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/demos/autoworld.webp)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/demos/autoworld.gif)
+
+[Open the short animation](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/demos/autoworld.gif) · [Scenario and recording notes](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos)
+
+Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing walkthrough stops before submitting customer data, bookings or payments. The static preview keeps animation downloads optional.
+
 ## System overview
 
 ```mermaid
@@ -40,6 +48,18 @@ Canonical source repository for the AutoWorld Georgia Telegram Mini App and Yand
 
 ## Access
 Administrative access is restricted by application configuration. Review the authorization policy before deployment.
+
+## Local build and runtime
+
+Use Node.js 22 or newer. `npm run check` uses the POSIX `rm` command; run the full check in Linux/WSL or another POSIX shell. For a Windows-native build, use `node scripts/build-autoworld.mjs` after installing dependencies.
+
+```bash
+npm ci
+npm run build
+npm run start:yandex
+```
+
+The service listens on `PORT` (default 8080) and serves `dist/`. Data-backed routes require `YDB_CONNECTION_STRING` and authorized Yandex credentials. `AUTO_SALE_API_KEY` protects configured service access; `AUTO_SALE_MEDIA_BUCKET` configures object storage. Telegram and VK integrations need their own approved server-side credentials. Keep values outside Git and do not enable public demo writes against client data. See [Yandex migration notes](YANDEX_MIGRATION.md) and the runtime modules in `server/` for provider-specific configuration.
 
 ## Verification
 Run:
