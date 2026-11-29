@@ -20,14 +20,9 @@ Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing w
 
 ## System overview
 
-```mermaid
-flowchart LR
-  A[Telegram / browser] --> B[Mini App]
-  B --> C[Node.js backend]
-  C --> D[YDB]
-  C --> E[Object storage]
-  F[Telegram bot / webhook] --> C
-```
+![autoworld system overview](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/autoworld.svg)
+
+[Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/autoworld.mmd)
 
 **Local verification:** `npm ci` · `npm run check`
 
