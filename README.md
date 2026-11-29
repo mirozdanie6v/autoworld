@@ -20,7 +20,7 @@ Recorded from the public interface on 2026-11-30 (Asia/Bangkok). This browsing w
 
 ## System overview
 
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/autoworld.png" width="744" alt="autoworld system overview">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/architecture/autoworld.png?v=20261130.2" width="744" alt="autoworld system overview">
 
 [Editable Mermaid source](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/architecture/autoworld.mmd)
 
