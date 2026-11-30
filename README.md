@@ -70,3 +70,9 @@ branch `autosale/post-delete-cleanup`,
 commit `f9c87829591ff97d4f5e4223c875a96a7329a51a`.
 
 The old mixed repository is a historical source only for AutoWorld after cutover.
+
+
+<!-- viiversion-case-library -->
+## Portfolio case
+
+[Product purpose, user journey and engineering evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) · [All VIIVERSION cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
